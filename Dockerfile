@@ -9,7 +9,7 @@
 # Keep behavior aligned with render-worker/Dockerfile: Node 20, bun, ffmpeg,
 # Remotion runtime libraries, health server on $PORT, and start.mjs entrypoint.
 
-FROM node:20-bookworm-slim
+FROM node:26-bookworm-slim
 
 ENV DEBIAN_FRONTEND=noninteractive \
     NODE_ENV=production \
